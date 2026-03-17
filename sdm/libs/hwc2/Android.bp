@@ -87,13 +87,13 @@ cc_library_shared {
     ],
 
     required: [
-        "vendor.qti.hardware.display.composer-service.xml",
+        "android.hardware.graphics.composer-qti-display.xml",
     ],
 }
 
 prebuilt_etc_xml {
-    name: "vendor.qti.hardware.display.composer-service.xml",
-    src: "vendor.qti.hardware.display.composer-service.xml",
+    name: "android.hardware.graphics.composer-qti-display.xml",
+    src: "android.hardware.graphics.composer-qti-display.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     vendor: true,
