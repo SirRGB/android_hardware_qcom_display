@@ -5,6 +5,8 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.composer@2.4-service \
     android.hardware.graphics.mapper@2.0-impl-qti-display \
     vendor.qti.hardware.display.allocator-service \
+    android.hardware.light@2.0-impl \
+    android.hardware.light@2.0-service \
     hwcomposer.qcom \
     libqdutils \
     libqdMetaData \
